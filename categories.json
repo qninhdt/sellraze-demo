@@ -1,0 +1,34 @@
+{
+  "common_attributes": ["brand", "primary_color"],
+  "categories": {
+    "Fashion": {
+      "classification_prompt": "a photo of a clothing item like shirt or jacket",
+      "specific_attributes": [
+        "clothing_type",
+        "target_gender",
+        "size_label",
+        "fit_style",
+        "care_instructions"
+      ]
+    },
+    "Books": {
+      "classification_prompt": "a photo of a book cover",
+      "specific_attributes": [
+        "author_name",
+        "book_genre",
+        "publication_language",
+        "cover_type"
+      ]
+    },
+    "Electronics & Home": {
+      "classification_prompt": "a photo of an electronic device, appliance or furniture",
+      "specific_attributes": [
+        "model_number",
+        "power_source",
+        "dimensions_estimate",
+        "connectivity_type",
+        "warranty_status"
+      ]
+    }
+  }
+}

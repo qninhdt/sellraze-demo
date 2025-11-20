@@ -1,0 +1,136 @@
+[
+  {
+    "id": "b001",
+    "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
+    "category": "Books",
+    "image_path": "2.jpg",
+    "price": 3.5,
+    "attributes": {
+      "brand": "Nha Nam",
+      "primary_color": "Blue",
+      "material": "Paper",
+      "author_name": "Rosie Nguyen",
+      "book_genre": "Self-help",
+      "publication_language": "Vietnamese",
+      "cover_type": "Paperback"
+    }
+  },
+  {
+    "id": "b002",
+    "name": "Harry Potter và Hòn Đá Phù Thủy",
+    "category": "Books",
+    "image_path": "8.jpg",
+    "price": 12.0,
+    "attributes": {
+      "brand": "NXB Tre",
+      "primary_color": "Multicolor",
+      "material": "Paper",
+      "author_name": "J.K. Rowling",
+      "book_genre": "Fantasy",
+      "publication_language": "Vietnamese",
+      "cover_type": "Hardcover"
+    }
+  },
+  {
+    "id": "f002",
+    "name": "Vietnam Flag T-Shirt",
+    "category": "Fashion",
+    "image_path": "6.jpg",
+    "price": 7.5,
+    "attributes": {
+      "brand": "No Brand",
+      "primary_color": "Red",
+      "material": "Polyester",
+      "clothing_type": "T-Shirt",
+      "target_gender": "Unisex",
+      "size_label": "L",
+      "fit_style": "Regular",
+      "care_instructions": "Hand Wash"
+    }
+  },
+  {
+    "id": "f003",
+    "name": "Classic Black Leather Jacket",
+    "category": "Fashion",
+    "image_path": "5.jpg",
+    "price": 85.0,
+    "attributes": {
+      "brand": "Unknown",
+      "primary_color": "Black",
+      "material": "Leather",
+      "clothing_type": "Jacket",
+      "target_gender": "Men",
+      "size_label": "XL",
+      "fit_style": "Regular",
+      "care_instructions": "Dry Clean Only"
+    }
+  },
+  {
+    "id": "f004",
+    "name": "Vintage Brown Utility Jacket",
+    "category": "Fashion",
+    "image_path": "4.jpg",
+    "price": 60.0,
+    "attributes": {
+      "brand": "Sunds",
+      "primary_color": "Brown",
+      "material": "Faux Leather",
+      "clothing_type": "Jacket",
+      "target_gender": "Men",
+      "size_label": "L",
+      "fit_style": "Boxy",
+      "care_instructions": "Wipe Clean"
+    }
+  },
+  {
+    "id": "e001",
+    "name": "iPhone 12 Pro Blue",
+    "category": "Electronics & Home",
+    "image_path": "1.jpg",
+    "price": 500.0,
+    "attributes": {
+      "brand": "Apple",
+      "primary_color": "Pacific Blue",
+      "material": "Glass/Steel",
+      "model_number": "A2407",
+      "power_source": "Battery",
+      "dimensions_estimate": "6.1 inch",
+      "connectivity_type": "5G/Lightning",
+      "warranty_status": "Expired"
+    }
+  },
+  {
+    "id": "e002",
+    "name": "LG Smart Inverter AC",
+    "category": "Electronics & Home",
+    "image_path": "3.jpg",
+    "price": 250.0,
+    "attributes": {
+      "brand": "LG",
+      "primary_color": "White",
+      "condition": "Used",
+      "material": "Metal/Plastic",
+      "model_number": "Inverter V",
+      "power_source": "Electric (AC)",
+      "dimensions_estimate": "Outdoor Unit Large",
+      "connectivity_type": "None",
+      "warranty_status": "Unknown"
+    }
+  },
+  {
+    "id": "e003",
+    "name": "Ginkgo Pattern Sofa Cover",
+    "category": "Electronics & Home",
+    "image_path": "7.jpg",
+    "price": 150.0,
+    "attributes": {
+      "brand": "Decor",
+      "primary_color": "Beige/White",
+      "material": "Fabric/Wood",
+      "model_number": "N/A",
+      "power_source": "N/A",
+      "dimensions_estimate": "3-Seater",
+      "connectivity_type": "N/A"
+    }
+  }
+]
